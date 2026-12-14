@@ -65,6 +65,10 @@ Each Reason device gets its own layout that follows the DT-300's panel as closel
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7512287
+
 ## Licence
 
 MIT — see `LICENSE`.
